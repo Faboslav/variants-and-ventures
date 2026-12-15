@@ -128,6 +128,8 @@
 	"yacl3.config.variantsandventures:variantsandventures.enableFrostbiteSpawners.desc": "When enabled, spawners in dungeons in cold biomes can be frostbite spawners instead of zombie spawners.",
 	"yacl3.config.variantsandventures:variantsandventures.frostbiteSpawnerChance": "Chance of Frostbite spawners in dungeons",
 	"yacl3.config.variantsandventures:variantsandventures.frostbiteSpawnerChance.desc": "Chance of frostbite spawner in dungeons, for example 80% means that frostbite spawner will be in place of 80% of all zombie spawners in cold biomes.",
+	"yacl3.config.variantsandventures:variantsandventures.enableFrostbiteSpawnersInTrialChambers": "Enable Frostbite spawners in Trial Chambers",
+	"yacl3.config.variantsandventures:variantsandventures.enableFrostbiteSpawnersInTrialChambers.desc": "When enabled, spawners in trial chambers can be also frostbite spawners.",
 	"yacl3.config.variantsandventures:variantsandventures.enableBetterParchedSpawns": "Enable better Parched spawns",
 	"yacl3.config.variantsandventures:variantsandventures.enableBetterParchedSpawns.desc": "When enabled, parched can spawn instead of skeleton in desert biomes.",
 	"yacl3.config.variantsandventures:variantsandventures.parchedSpawnChance": "Spawn chance of Parched",
@@ -137,5 +139,7 @@
 	"yacl3.config.variantsandventures:variantsandventures.enableParchedSpawners": "Enable Parched spawners in dungeons",
 	"yacl3.config.variantsandventures:variantsandventures.enableParchedSpawners.desc": "When enabled, spawners in dungeons in desert biomes can be parched spawners instead of skeleton spawners.",
 	"yacl3.config.variantsandventures:variantsandventures.parchedSpawnerChance": "Chance of Parched spawners in dungeons",
-	"yacl3.config.variantsandventures:variantsandventures.parchedSpawnerChance.desc": "Chance of parched spawner in dungeons, for example 80% means that parched spawner will be in place of 80% of all skeleton spawners in desert biomes."
+	"yacl3.config.variantsandventures:variantsandventures.parchedSpawnerChance.desc": "Chance of parched spawner in dungeons, for example 80% means that parched spawner will be in place of 80% of all skeleton spawners in desert biomes.",
+	"yacl3.config.variantsandventures:variantsandventures.enableParchedSpawnersInTrialChambers": "Enable Parched spawners in Trial Chambers",
+	"yacl3.config.variantsandventures:variantsandventures.enableParchedSpawnersInTrialChambers.desc": "When enabled, spawners in trial chambers can be also parched spawners."
 }

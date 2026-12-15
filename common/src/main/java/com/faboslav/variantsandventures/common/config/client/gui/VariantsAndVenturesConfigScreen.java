@@ -105,6 +105,7 @@ public final class VariantsAndVenturesConfigScreen
 					.option(slider("frostbiteMinimumYLevel", VariantsAndVenturesConfig.FROSTBITE_MINIMUM_Y_LEVEL_DEFAULT_VALUE, () -> config.frostbiteMinimumYLevel, value -> config.frostbiteMinimumYLevel = value, -256, 256))
 					.option(bool("enableFrostbiteSpawners", VariantsAndVenturesConfig.ENABLE_FROSTBITE_SPAWNERS_DEFAULT_VALUE, () -> config.enableFrostbiteSpawners, value -> config.enableFrostbiteSpawners = value))
 					.option(slider("frostbiteSpawnerChance", VariantsAndVenturesConfig.FROSTBITE_SPAWNER_CHANCE_DEFAULT_VALUE, () -> config.frostbiteSpawnerChance, value -> config.frostbiteSpawnerChance = value, 0.0, 100.0))
+					.option(bool("enableFrostbiteSpawnersInTrialChambers", VariantsAndVenturesConfig.ENABLE_FROSTBITE_SPAWNERS_IN_TRIAL_CHAMBERS_DEFAULT_VALUE, () -> config.enableFrostbiteSpawnersInTrialChambers, value -> config.enableFrostbiteSpawnersInTrialChambers = value))
 					.build())
 				//?}
 				//? if >= 1.21.11 {
@@ -114,6 +115,7 @@ public final class VariantsAndVenturesConfigScreen
 					.option(slider("parchedMinimumYLevel", VariantsAndVenturesConfig.PARCHED_MINIMUM_Y_LEVEL_DEFAULT_VALUE, () -> config.parchedMinimumYLevel, value -> config.parchedMinimumYLevel = value, -256, 256))
 					.option(bool("enableParchedSpawners", VariantsAndVenturesConfig.ENABLE_PARCHED_SPAWNERS_DEFAULT_VALUE, () -> config.enableParchedSpawners, value -> config.enableParchedSpawners = value))
 					.option(slider("parchedSpawnerChance", VariantsAndVenturesConfig.PARCHED_SPAWNER_CHANCE_DEFAULT_VALUE, () -> config.parchedSpawnerChance, value -> config.parchedSpawnerChance = value, 0.0, 100.0))
+					.option(bool("enableParchedSpawnersInTrialChambers", VariantsAndVenturesConfig.ENABLE_PARCHED_SPAWNERS_IN_TRIAL_CHAMBERS_DEFAULT_VALUE, () -> config.enableParchedSpawnersInTrialChambers, value -> config.enableParchedSpawnersInTrialChambers = value))
 					.build())
 				//?}
 				.build())

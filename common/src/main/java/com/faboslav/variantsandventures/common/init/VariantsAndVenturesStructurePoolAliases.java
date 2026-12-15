@@ -84,6 +84,21 @@ public final class VariantsAndVenturesStructurePoolAliases
 					));
 				}
 
+				//? if >= 1.21.11 {
+				if (config.enableParchedSpawnersInTrialChambers) {
+					dataPoolBuilder.add(List.of(
+						PoolAliasBinding.direct(
+							"trial_chambers/spawner/contents/ranged",
+							"trial_chambers/spawner/ranged/parched"
+						),
+						PoolAliasBinding.direct(
+							"trial_chambers/spawner/contents/slow_ranged",
+							"trial_chambers/spawner/slow_ranged/parched"
+						)
+					));
+				}
+				//?}
+
 				if (config.enableVerdantSpawnersInTrialChambers) {
 					dataPoolBuilder.add(List.of(
 						PoolAliasBinding.direct(
@@ -136,6 +151,12 @@ public final class VariantsAndVenturesStructurePoolAliases
 						*///?}
 						dataPoolBuilder.add(value);
 					});
+
+					//? if >= 26.4 {
+					if(config.enableFrostbiteSpawnersInTrialChambers) {
+						dataPoolBuilder.add("trial_chambers/spawner/melee/frostbite");
+					}
+					//?}
 
 					//? if < 26.4 {
 					/*if(config.enableGelidSpawnersInTrialChambers) {

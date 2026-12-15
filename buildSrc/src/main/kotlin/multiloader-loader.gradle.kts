@@ -50,6 +50,12 @@ tasks {
 				exclude()
 			}
 		}
+
+		if (project.stonecutterBuild.eval(commonMod.mc, "<1.21.11")) {
+			filesMatching("**/trial_chambers/**/*parched*") {
+				exclude()
+			}
+		}
     }
 
 	jar {

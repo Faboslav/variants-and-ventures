@@ -4,6 +4,8 @@
 - Removed Resourceful Lib dependency
 - Replaced gelid with vanilla frostbite on 26.4
 - Added frostbite config options for 26.4
+- Added parched spawners to trial chambers
+- Added frostbite spawners to trial chambers
 
 ## 1.0.30
 

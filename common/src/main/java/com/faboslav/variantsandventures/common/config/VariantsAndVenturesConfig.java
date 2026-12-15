@@ -67,6 +67,7 @@ public final class VariantsAndVenturesConfig
 	public static final int FROSTBITE_MINIMUM_Y_LEVEL_DEFAULT_VALUE = -64;
 	public static final boolean ENABLE_FROSTBITE_SPAWNERS_DEFAULT_VALUE = true;
 	public static final double FROSTBITE_SPAWNER_CHANCE_DEFAULT_VALUE = 80;
+	public static final boolean ENABLE_FROSTBITE_SPAWNERS_IN_TRIAL_CHAMBERS_DEFAULT_VALUE = true;
 	//?}
 
 	//? if >= 1.21.11 {
@@ -75,6 +76,7 @@ public final class VariantsAndVenturesConfig
 	public static final int PARCHED_MINIMUM_Y_LEVEL_DEFAULT_VALUE = -64;
 	public static final boolean ENABLE_PARCHED_SPAWNERS_DEFAULT_VALUE = true;
 	public static final double PARCHED_SPAWNER_CHANCE_DEFAULT_VALUE = 80;
+	public static final boolean ENABLE_PARCHED_SPAWNERS_IN_TRIAL_CHAMBERS_DEFAULT_VALUE = true;
 	//?}
 
 	//? if < 26.4 {
@@ -142,6 +144,7 @@ public final class VariantsAndVenturesConfig
 	public int frostbiteMinimumYLevel = FROSTBITE_MINIMUM_Y_LEVEL_DEFAULT_VALUE;
 	public boolean enableFrostbiteSpawners = ENABLE_FROSTBITE_SPAWNERS_DEFAULT_VALUE;
 	public double frostbiteSpawnerChance = FROSTBITE_SPAWNER_CHANCE_DEFAULT_VALUE;
+	public boolean enableFrostbiteSpawnersInTrialChambers = ENABLE_FROSTBITE_SPAWNERS_IN_TRIAL_CHAMBERS_DEFAULT_VALUE;
 	//?}
 
 	//? if >= 1.21.11 {
@@ -150,6 +153,7 @@ public final class VariantsAndVenturesConfig
 	public int parchedMinimumYLevel = PARCHED_MINIMUM_Y_LEVEL_DEFAULT_VALUE;
 	public boolean enableParchedSpawners = ENABLE_PARCHED_SPAWNERS_DEFAULT_VALUE;
 	public double parchedSpawnerChance = PARCHED_SPAWNER_CHANCE_DEFAULT_VALUE;
+	public boolean enableParchedSpawnersInTrialChambers = ENABLE_PARCHED_SPAWNERS_IN_TRIAL_CHAMBERS_DEFAULT_VALUE;
 	//?}
 
 	public static void load() {

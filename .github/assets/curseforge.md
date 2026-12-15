@@ -152,6 +152,12 @@
 	<li>Possibility of Husk monster spawners</li>
 	<li>Improved Bogged spawning logic</li>
 	<li>Possibility of Bogged monster spawners</li>
+	<li>Improved Parched spawning logic (1.21.11+)</li>
+	<li>Possibility of Parched monster spawners (1.21.11+)</li>
+	<li>Possibility of Parched trial spawners in the Trial Chambers (1.21.11+)</li>
+	<li>Improved Frostbite spawning logic (26.4+)</li>
+	<li>Possibility of Frostbite monster spawners (26.4+)</li>
+	<li>Possibility of Frostbite trial spawners in the Trial Chambers (26.4+)</li>
 </ul>
 
 <br>
