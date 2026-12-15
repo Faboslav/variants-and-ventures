@@ -1,24 +1,32 @@
 package com.faboslav.variantsandventures.common.mixin;
 
-import com.faboslav.variantsandventures.common.api.ZombieApi;
-import com.faboslav.variantsandventures.common.init.VariantsAndVenturesEntityTypes;
-import com.faboslav.variantsandventures.common.network.packet.SyncZombieIsShakingPacketFromServer;
-import com.llamalad7.mixinextras.injector.wrapmethod.WrapMethod;
-import com.llamalad7.mixinextras.injector.wrapoperation.Operation;
 import net.minecraft.world.entity.EntityType;
 import net.minecraft.world.entity.monster.zombie.Zombie;
 import net.minecraft.world.level.Level;
 import org.spongepowered.asm.mixin.Mixin;
-import org.spongepowered.asm.mixin.Unique;
 
-//? if >= 1.21.4 {
-import net.minecraft.world.entity.ConversionParams;
-//?}
+//? if < 26.4 {
+/*import com.faboslav.variantsandventures.common.api.ZombieApi;
+import com.faboslav.variantsandventures.common.init.VariantsAndVenturesEntityTypes;
+import com.faboslav.variantsandventures.common.network.packet.SyncZombieIsShakingPacketFromServer;
+import com.llamalad7.mixinextras.injector.wrapmethod.WrapMethod;
+import com.llamalad7.mixinextras.injector.wrapoperation.Operation;
+import org.spongepowered.asm.mixin.Unique;
+*///?}
+
+//? if >= 1.21.4 && < 26.4 {
+/*import net.minecraft.world.entity.ConversionParams;
+*///?}
 
 @Mixin(Zombie.class)
-public abstract class ZombieMixin extends ZombieMonsterMixin implements ZombieApi
+//? if >= 26.4 {
+public abstract class ZombieMixin extends ZombieMonsterMixin
+//?} else {
+/*public abstract class ZombieMixin extends ZombieMonsterMixin implements ZombieApi
+*///?}
 {
-	@Unique
+	//? if < 26.4 {
+	/*@Unique
 	private int variantsandventures$inPowderSnowTime;
 
 	@Unique
@@ -26,13 +34,14 @@ public abstract class ZombieMixin extends ZombieMonsterMixin implements ZombieAp
 
 	@Unique
 	private boolean variantsandventures$isConverting;
+	*///?}
 
 	public ZombieMixin(EntityType<?> entityType, Level level) {
 		super(entityType, level);
 	}
 
-
-	@Unique
+	//? if < 26.4 {
+	/*@Unique
 	public boolean variantsandventures$isFreezeConverting() {
 		return this.variantsandventures$isConverting;
 	}
@@ -99,15 +108,16 @@ public abstract class ZombieMixin extends ZombieMonsterMixin implements ZombieAp
 			}
 		});
 		//?} else {
-		/*this.convertTo(VariantsAndVenturesEntityTypes.GELID.get(), true);
+		/^this.convertTo(VariantsAndVenturesEntityTypes.GELID.get(), true);
 		if (!this.isSilent()) {
 			this.level().levelEvent(null, 1048, this.blockPosition(), 0);
 		}
-		*///?}
+		^///?}
 	}
 
 	@Override
 	public boolean variantsandventures$canFreeze(Operation<Boolean> original) {
 		return false;
 	}
+	*///?}
 }

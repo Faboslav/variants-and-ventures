@@ -1,5 +1,6 @@
 {
-	"entity.gelid.ambient": {
+	//? if < 26.4 {
+	/*"entity.gelid.ambient": {
 		"sounds": [
 			"variantsandventures:entity/gelid/ambient1",
 			"variantsandventures:entity/gelid/ambient2",
@@ -41,6 +42,7 @@
 		],
 		"subtitle": "subtitles.block.generic.footsteps"
 	},
+	*///?}
 	"entity.murk.attack": {
 		"sounds": [
 			"variantsandventures:entity/murk/attack1",
@@ -121,13 +123,15 @@
 		],
 		"subtitle": "subtitles.block.generic.footsteps"
 	},
-	"entity.snowball.impact": {
+	//? if < 26.4 {
+	/*"entity.snowball.impact": {
 		"sounds": [
 			"variantsandventures:entity/snowball/impact1",
 			"variantsandventures:entity/snowball/impact2"
 		],
 		"subtitle": "subtitles.entity.variantsandventures.snowball.impact"
 	},
+	*///?}
 	"entity.thicket.ambient": {
 		"sounds": [
 			"variantsandventures:entity/thicket/ambient1",

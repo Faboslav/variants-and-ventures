@@ -1,4 +1,5 @@
-package com.faboslav.variantsandventures.common.api;
+//? if < 26.4 {
+/*package com.faboslav.variantsandventures.common.api;
 
 public interface ZombieApi
 {
@@ -6,3 +7,4 @@ public interface ZombieApi
 
 	boolean variantsandventures$isShaking();
 }
+*///?}

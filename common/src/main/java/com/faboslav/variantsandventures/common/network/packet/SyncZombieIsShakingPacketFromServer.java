@@ -1,11 +1,12 @@
-package com.faboslav.variantsandventures.common.network.packet;
+//? if < 26.4 {
+/*package com.faboslav.variantsandventures.common.network.packet;
 
 import com.faboslav.variantsandventures.common.VariantsAndVentures;
 import com.faboslav.variantsandventures.common.api.ZombieApi;
 import com.faboslav.variantsandventures.common.network.MessageHandler;
-import com.teamresourceful.resourcefullib.common.network.Packet;
-import com.teamresourceful.resourcefullib.common.network.base.ClientboundPacketType;
-import com.teamresourceful.resourcefullib.common.network.base.PacketType;
+import com.faboslav.variantsandventures.common.network.Packet;
+import com.faboslav.variantsandventures.common.network.base.ClientboundPacketType;
+import com.faboslav.variantsandventures.common.network.base.PacketType;
 import net.minecraft.client.Minecraft;
 import net.minecraft.resources.Identifier;
 import net.minecraft.world.entity.Entity;
@@ -14,8 +15,8 @@ import net.minecraft.world.entity.monster.zombie.Zombie;
 //? if >= 1.21.1 {
 import net.minecraft.network.RegistryFriendlyByteBuf;
 //?} else {
-//import net.minecraft.network.FriendlyByteBuf;
-//?}
+/^import net.minecraft.network.FriendlyByteBuf;
+^///?}
 
 public record SyncZombieIsShakingPacketFromServer(int zombieId, boolean isShaking) implements Packet<SyncZombieIsShakingPacketFromServer> {
 
@@ -39,8 +40,8 @@ public record SyncZombieIsShakingPacketFromServer(int zombieId, boolean isShakin
 			//? if >= 1.21.1 {
 			RegistryFriendlyByteBuf buffer
 			//?} else {
-			//FriendlyByteBuf buffer
-			 //?}
+			/^FriendlyByteBuf buffer
+			 ^///?}
 		) {
 			buffer.writeVarInt(message.zombieId());
 			buffer.writeBoolean(message.isShaking());
@@ -51,8 +52,8 @@ public record SyncZombieIsShakingPacketFromServer(int zombieId, boolean isShakin
 			//? if >= 1.21.1 {
 			RegistryFriendlyByteBuf buffer
 			//?} else {
-			//FriendlyByteBuf buffer
-			//?}
+			/^FriendlyByteBuf buffer
+			^///?}
 		) {
 			return new SyncZombieIsShakingPacketFromServer(buffer.readVarInt(), buffer.readBoolean());
 		}
@@ -69,11 +70,11 @@ public record SyncZombieIsShakingPacketFromServer(int zombieId, boolean isShakin
 		}
 
 		//? if < 1.21.1 {
-		/*@Override
-		public Class<SyncZombieIsShakingPacketFromServer> type() {
+		/^@Override
+		public Class<SyncZombieIsShakingPacketFromServer> messageClass() {
 			return SyncZombieIsShakingPacketFromServer.class;
 		}
-		*///?}
+		^///?}
 
 		@Override
 		public Identifier id() {
@@ -81,3 +82,4 @@ public record SyncZombieIsShakingPacketFromServer(int zombieId, boolean isShakin
 		}
 	}
 }
+*///?}

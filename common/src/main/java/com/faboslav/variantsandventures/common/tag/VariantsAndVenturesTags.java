@@ -11,7 +11,11 @@ public final class VariantsAndVenturesTags
 	//? if >= 1.21 {
 	public static final TagKey<Biome> HAS_BOGGED = biomeTag("has_bogged");
 	//?}
-	public static final TagKey<Biome> HAS_GELID = biomeTag("has_gelid");
+	//? if >= 26.4 {
+	public static final TagKey<Biome> HAS_FROSTBITE = biomeTag("has_frostbite");
+	//?} else {
+	/*public static final TagKey<Biome> HAS_GELID = biomeTag("has_gelid");
+	*///?}
 	public static final TagKey<Biome> HAS_HUSK = biomeTag("has_husk");
 	public static final TagKey<Biome> HAS_MURK = biomeTag("has_murk");
 	//? if >= 1.21.11 {
@@ -21,7 +25,9 @@ public final class VariantsAndVenturesTags
 	public static final TagKey<Biome> HAS_THICKET = biomeTag("has_thicket");
 	public static final TagKey<Biome> HAS_VERDANT = biomeTag("has_verdant");
 
-	public static final TagKey<Block> GELID_IMMUNE_TO = blockTag("gelid_immune_to");
+	//? if < 26.4 {
+	/*public static final TagKey<Block> GELID_IMMUNE_TO = blockTag("gelid_immune_to");
+	*///?}
 
 	private static TagKey<Biome> biomeTag(String name) {
 		return TagKey.create(Registries.BIOME, VariantsAndVentures.makeID(name));

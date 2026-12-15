@@ -1,4 +1,5 @@
-package com.faboslav.variantsandventures.common.entity.ai;
+//? if < 26.4 {
+/*package com.faboslav.variantsandventures.common.entity.ai;
 
 import com.faboslav.variantsandventures.common.entity.mob.GelidEntity;
 import net.minecraft.util.Mth;
@@ -73,7 +74,8 @@ public final class GelidSnowballRangedAttackGoal extends Goal
 		}
 
 		float f = (float) Math.sqrt(d) / this.maxShootRange;
-		float g = Mth.clamp(f, 0.1F, 1.0F);
+		float g = Math.clamp(f, 0.1F, 1.0F);
 		this.gelid.throwSnowball(this.target, g);
 	}
 }
+*///?}

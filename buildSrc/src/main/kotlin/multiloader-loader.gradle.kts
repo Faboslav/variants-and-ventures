@@ -30,6 +30,26 @@ tasks {
     processResources {
         dependsOn(commonResources)
         from(commonResources)
+
+		if (project.stonecutterBuild.eval(commonMod.mc, ">=26.4")) {
+			includeEmptyDirs = false
+
+			eachFile {
+				if (relativePath.pathString.contains("gelid")) {
+					exclude()
+				}
+			}
+
+			filesMatching("**/*gelid*") {
+				exclude()
+			}
+
+			exclude("**/sounds/entity/snowball/**")
+		} else {
+			filesMatching("**/*frostbite*") {
+				exclude()
+			}
+		}
     }
 
 	jar {

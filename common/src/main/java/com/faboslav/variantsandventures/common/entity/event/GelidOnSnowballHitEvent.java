@@ -1,4 +1,5 @@
-package com.faboslav.variantsandventures.common.entity.event;
+//? if < 26.4 {
+/*package com.faboslav.variantsandventures.common.entity.event;
 
 import com.faboslav.variantsandventures.common.entity.mob.GelidEntity;
 import com.faboslav.variantsandventures.common.events.entity.ProjectileHitEvent;
@@ -37,3 +38,4 @@ public final class GelidOnSnowballHitEvent
 		return VariantsAndVenturesSoundEvents.ENTITY_SNOWBALL_IMPACT.get();
 	}
 }
+*///?}

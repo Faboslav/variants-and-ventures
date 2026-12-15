@@ -1,4 +1,5 @@
-package com.faboslav.variantsandventures.common.entity.event;
+//? if < 26.4 {
+/*package com.faboslav.variantsandventures.common.entity.event;
 
 import com.faboslav.variantsandventures.common.VariantsAndVentures;
 import com.faboslav.variantsandventures.common.events.entity.EntitySpawnEvent;
@@ -20,3 +21,4 @@ public final class GelidOnEntitySpawn
 		);
 	}
 }
+*///?}

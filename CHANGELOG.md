@@ -1,3 +1,10 @@
+## 1.0.31
+
+- Ported to 26.4
+- Removed Resourceful Lib dependency
+- Replaced gelid with vanilla frostbite on 26.4
+- Added frostbite config options for 26.4
+
 ## 1.0.30
 
 - Fixed verdant dropping uncraftable tipped arrows instead of arrows of poison

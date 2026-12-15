@@ -58,6 +58,10 @@
 	<li>Possibility of Gelid trial spawners in the Trial Chambers</li>
 </ul>
 
+<p style="font-size: 18px;">
+	On 26.4 and newer, the gelid is automatically replaced by the vanilla Frostbite by default.
+</p>
+
 <br>
 <br>	
 <h1>Thicket (Jungle Zombie)</h1>

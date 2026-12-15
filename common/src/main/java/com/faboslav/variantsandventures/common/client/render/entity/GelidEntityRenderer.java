@@ -1,4 +1,5 @@
-package com.faboslav.variantsandventures.common.client.render.entity;
+//? if < 26.4 {
+/*package com.faboslav.variantsandventures.common.client.render.entity;
 
 import com.faboslav.variantsandventures.common.VariantsAndVentures;
 import com.faboslav.variantsandventures.common.client.render.entity.feature.GelidOverlayFeatureRenderer;
@@ -25,8 +26,8 @@ import net.minecraft.client.renderer.entity.ArmorModelSet;
 //? if >= 1.21.3 {
 public class GelidEntityRenderer extends AbstractZombieRenderer<GelidEntity, ZombieRenderState, GelidEntityModel<ZombieRenderState>>
 //? } else {
-//public class GelidEntityRenderer extends AbstractZombieRenderer<GelidEntity, GelidEntityModel<GelidEntity>>
-//?}
+/^public class GelidEntityRenderer extends AbstractZombieRenderer<GelidEntity, GelidEntityModel<GelidEntity>>
+^///?}
 {
 	public static final Identifier TEXTURE = VariantsAndVentures.makeID("textures/entity/gelid/gelid.png");
 	//? if >= 26.1 {
@@ -43,7 +44,7 @@ public class GelidEntityRenderer extends AbstractZombieRenderer<GelidEntity, Zom
 			ArmorModelSet.bake(VariantsAndVenturesModelLayers.GELID_BABY_ARMOR, context.getModelSet(), GelidEntityModel::new)
 		);
 		//? } else if >= 1.21.3 {
-		/*super(
+		/^super(
 			context,
 			new GelidEntityModel<>(context.bakeLayer(VariantsAndVenturesModelLayers.GELID)),
 			new GelidEntityModel<>(context.bakeLayer(VariantsAndVenturesModelLayers.GELID_BABY)),
@@ -52,14 +53,14 @@ public class GelidEntityRenderer extends AbstractZombieRenderer<GelidEntity, Zom
 			new GelidEntityModel(context.bakeLayer(VariantsAndVenturesModelLayers.GELID_BABY_INNER_ARMOR)),
 			new GelidEntityModel(context.bakeLayer(VariantsAndVenturesModelLayers.GELID_BABY_OUTER_ARMOR))
 		);
-		*///?} else {
-		/*super(
+		^///?} else {
+		/^super(
 			context,
 			new GelidEntityModel<>(context.bakeLayer(VariantsAndVenturesModelLayers.GELID)),
 			new GelidEntityModel<>(context.bakeLayer(VariantsAndVenturesModelLayers.GELID_INNER_ARMOR)),
 			new GelidEntityModel<>(context.bakeLayer(VariantsAndVenturesModelLayers.GELID_OUTER_ARMOR))
 		);
-		*///?}
+		^///?}
 
 		this.addLayer(new GelidOverlayFeatureRenderer(this, context.getModelSet()));
 	}
@@ -74,23 +75,23 @@ public class GelidEntityRenderer extends AbstractZombieRenderer<GelidEntity, Zom
 		//? if >= 26.1 {
 		return state.isBaby ? BABY_TEXTURE : TEXTURE;
 		//?} else {
-		//return TEXTURE;
-		//?}
+		/^return TEXTURE;
+		^///?}
 	}
 	//?} else {
-	/*@Override
+	/^@Override
 	public Identifier getTextureLocation(GelidEntity gelid) {
 		return TEXTURE;
 	}
-	*///?}
+	^///?}
 
 	//? if < 1.21.3 {
-	/*@Override
+	/^@Override
 	protected void scale(GelidEntity gelid, PoseStack matrixStack, float partialTick) {
 		matrixStack.scale(1.0625F, 1.0625F, 1.0625F);
 		super.scale(gelid, matrixStack, partialTick);
 	}
-	*///?}
+	^///?}
 
 	//? if >= 1.21.3 {
 	@Override
@@ -104,7 +105,7 @@ public class GelidEntityRenderer extends AbstractZombieRenderer<GelidEntity, Zom
 		}
 	}
 	//?} else {
-	/*@Override
+	/^@Override
 	protected void setupRotations(
 		GelidEntity gelid,
 		PoseStack matrices,
@@ -132,5 +133,6 @@ public class GelidEntityRenderer extends AbstractZombieRenderer<GelidEntity, Zom
 			matrices.rotate(Axis.XP.rotationDegrees(angle));
 		}
 	}
-	*///?}
+	^///?}
 }
+*///?}

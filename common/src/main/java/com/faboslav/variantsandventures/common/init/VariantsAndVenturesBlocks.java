@@ -1,8 +1,8 @@
 package com.faboslav.variantsandventures.common.init;
 
 import com.faboslav.variantsandventures.common.VariantsAndVentures;
-import com.teamresourceful.resourcefullib.common.registry.ResourcefulRegistries;
-import com.teamresourceful.resourcefullib.common.registry.ResourcefulRegistry;
+import com.faboslav.variantsandventures.common.registry.RegistryProvider;
+import com.faboslav.variantsandventures.common.registry.RegistryProviders;
 import net.minecraft.core.registries.BuiltInRegistries;
 import net.minecraft.world.level.block.Block;
 import net.minecraft.world.level.block.Blocks;
@@ -12,7 +12,7 @@ import net.minecraft.world.level.block.Blocks;
  */
 public final class VariantsAndVenturesBlocks
 {
-	public static final ResourcefulRegistry<Block> BLOCKS = ResourcefulRegistries.create(BuiltInRegistries.BLOCK, VariantsAndVentures.MOD_ID);
+	public static final RegistryProvider<Block> BLOCKS = RegistryProviders.create(BuiltInRegistries.BLOCK, VariantsAndVentures.MOD_ID);
 
 	private VariantsAndVenturesBlocks() {
 	}

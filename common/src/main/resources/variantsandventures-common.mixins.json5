@@ -3,6 +3,11 @@
   "package": "com.faboslav.variantsandventures.common.mixin",
   "refmap": "${modId}.refmap.json",
   "compatibilityLevel": "JAVA_${javaVersion}",
+  //? if >= 26.4 {
+  "mixinextras": {
+    "minVersion": "0.5.0"
+  },
+  //?}
   "minVersion": "0.8",
   "plugin": "com.faboslav.variantsandventures.common.mixin.plugin.VariantsAndVenturesMixinPlugin",
   "injectors": {
@@ -11,6 +16,8 @@
   "mixins": [
     "AbstractArrowMixin",
     "AbstractArrowProjectileMixin",
+    "datafix.DataFixersMixin",
+    "datafix.V1460Mixin",
     "DungeonFeatureMixin",
     "JigsawStructureAccessor",
     "MobAccessor",

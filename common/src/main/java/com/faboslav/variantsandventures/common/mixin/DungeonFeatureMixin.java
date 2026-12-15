@@ -41,7 +41,16 @@ public abstract class DungeonFeatureMixin
 				return VersionedEntityType.HUSK;
 			}
 
+			//? if >= 26.4 {
 			if (
+				biome.is(VariantsAndVenturesTags.HAS_FROSTBITE)
+				&& VariantsAndVentures.getConfig().enableFrostbiteSpawners
+				&& random.get().nextInt(100) < VariantsAndVentures.getConfig().frostbiteSpawnerChance
+			) {
+				return VersionedEntityType.FROSTBITE;
+			}
+			//?} else {
+			/*if (
 				biome.is(VariantsAndVenturesTags.HAS_GELID)
 				&& VariantsAndVentures.getConfig().enableGelid
 				&& VariantsAndVentures.getConfig().enableGelidSpawners
@@ -49,6 +58,7 @@ public abstract class DungeonFeatureMixin
 			) {
 				return VariantsAndVenturesEntityTypes.GELID.get();
 			}
+			*///?}
 
 			if (
 				biome.is(VariantsAndVenturesTags.HAS_THICKET)

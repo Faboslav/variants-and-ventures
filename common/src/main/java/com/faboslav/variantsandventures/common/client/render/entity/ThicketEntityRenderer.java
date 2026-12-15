@@ -25,8 +25,8 @@ import net.minecraft.client.renderer.entity.ArmorModelSet;
 //? if >= 1.21.3 {
 public class ThicketEntityRenderer extends AbstractZombieRenderer<ThicketEntity, ZombieRenderState, ThicketEntityModel<ZombieRenderState>>
  //? } else {
-//public class ThicketEntityRenderer extends AbstractZombieRenderer<ThicketEntity, ThicketEntityModel<ThicketEntity>>
-//?}
+/*public class ThicketEntityRenderer extends AbstractZombieRenderer<ThicketEntity, ThicketEntityModel<ThicketEntity>>
+*///?}
 {
 	public static final Identifier TEXTURE = VariantsAndVentures.makeID("textures/entity/thicket/thicket.png");
 	//? if >= 26.1 {
@@ -74,8 +74,8 @@ public class ThicketEntityRenderer extends AbstractZombieRenderer<ThicketEntity,
 		//? if >= 26.1 {
 		return state.isBaby ? BABY_TEXTURE : TEXTURE;
 		//?} else {
-		//return TEXTURE;
-		//?}
+		/*return TEXTURE;
+		*///?}
 	}
 	//?} else {
 	/*@Override

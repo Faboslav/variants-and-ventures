@@ -60,8 +60,8 @@ public final class OnEntitySpawn
 			//? if >=1.21.5 {
 			entityToSpawn.snapTo(entity.getX(), entity.getY(), entity.getZ(), entityToSpawn.getRandom().nextFloat() * 360.0F, 0.0F);
 			//?} else {
-			//entityToSpawn.moveTo(entity.getX(), entity.getY(), entity.getZ(), entityToSpawn.getRandom().nextFloat() * 360.0F, 0.0F);
-			//?}
+			/*entityToSpawn.moveTo(entity.getX(), entity.getY(), entity.getZ(), entityToSpawn.getRandom().nextFloat() * 360.0F, 0.0F);
+			*///?}
 
 			entityToSpawn.copyPosition(entity);
 			entityToSpawn.yBodyRotO = entity.yBodyRotO;
@@ -92,8 +92,8 @@ public final class OnEntitySpawn
 					//? if >= 1.21.5 {
 					dropChance = entity.getDropChances().byEquipment(equipmentSlot);
 					//?} else {
-					//dropChance = ((MobAccessor) entity).variantsandventures$getEquipmentDropChance(equipmentSlot);
-					//?}
+					/*dropChance = ((MobAccessor) entity).variantsandventures$getEquipmentDropChance(equipmentSlot);
+					*///?}
 					entityToSpawn.setDropChance(equipmentSlot, dropChance);
 				}
 			}
@@ -120,8 +120,8 @@ public final class OnEntitySpawn
 			event.spawnReason(),
 			null
 			//? < 1.21.1 {
-			//, null
-			//?}
+			/*, null
+			*///?}
 		);
 
 		return world.addFreshEntity(entityToSpawn);

@@ -9,6 +9,7 @@ import com.faboslav.variantsandventures.common.events.lifecycle.RegisterEntitySp
 import com.faboslav.variantsandventures.common.events.lifecycle.SetupEvent;
 import com.faboslav.variantsandventures.common.init.VariantsAndVenturesStructurePoolAliases;
 import com.faboslav.variantsandventures.neoforge.init.VariantsAndVenturesBiomeModifiers;
+import com.faboslav.variantsandventures.neoforge.platform.NetworkPlatform;
 import net.minecraft.core.registries.BuiltInRegistries;
 import net.minecraft.world.entity.EntityType;
 import net.minecraft.world.entity.Mob;
@@ -23,6 +24,7 @@ import net.neoforged.neoforge.event.entity.EntityAttributeCreationEvent;
 import net.neoforged.neoforge.event.entity.RegisterSpawnPlacementsEvent;
 import net.neoforged.neoforge.event.entity.living.FinalizeSpawnEvent;
 import net.neoforged.neoforge.event.server.ServerAboutToStartEvent;
+import net.neoforged.neoforge.network.event.RegisterPayloadHandlersEvent;
 
 @Mod(VariantsAndVentures.MOD_ID)
 public final class VariantsAndVenturesNeoForge
@@ -36,8 +38,8 @@ public final class VariantsAndVenturesNeoForge
 		//? if >= 1.21.9 {
 		if (FMLEnvironment.getDist() == Dist.CLIENT)
 		//?} else {
-		//if (FMLEnvironment.dist == Dist.CLIENT)
-		//?}
+		/*if (FMLEnvironment.dist == Dist.CLIENT)
+		*///?}
 		{
 			VariantsAndVenturesClientNeoForge.init(modEventBus, eventBus);
 		}
@@ -49,6 +51,7 @@ public final class VariantsAndVenturesNeoForge
 		modEventBus.addListener(VariantsAndVenturesNeoForge::onAddItemGroupEntries);
 		modEventBus.addListener(VariantsAndVenturesNeoForge::onRegisterAttributes);
 		modEventBus.addListener(VariantsAndVenturesNeoForge::onRegisterSpawnRestrictions);
+		modEventBus.addListener(VariantsAndVenturesNeoForge::onRegisterPayloadHandlers);
 	}
 
 	private static void onSetup(FMLCommonSetupEvent event) {
@@ -84,6 +87,10 @@ public final class VariantsAndVenturesNeoForge
 
 	private static void onRegisterSpawnRestrictions(RegisterSpawnPlacementsEvent event) {
 		RegisterEntitySpawnRestrictionsEvent.EVENT.invoke(new RegisterEntitySpawnRestrictionsEvent(VariantsAndVenturesNeoForge.registerEntitySpawnRestriction(event)));
+	}
+
+	private static void onRegisterPayloadHandlers(RegisterPayloadHandlersEvent event) {
+		NetworkPlatform.onRegisterPayloadHandlers(event);
 	}
 
 	private static RegisterEntitySpawnRestrictionsEvent.Registrar registerEntitySpawnRestriction(

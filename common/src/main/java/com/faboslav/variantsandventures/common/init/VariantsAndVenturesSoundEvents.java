@@ -1,9 +1,9 @@
 package com.faboslav.variantsandventures.common.init;
 
 import com.faboslav.variantsandventures.common.VariantsAndVentures;
-import com.teamresourceful.resourcefullib.common.registry.RegistryEntry;
-import com.teamresourceful.resourcefullib.common.registry.ResourcefulRegistries;
-import com.teamresourceful.resourcefullib.common.registry.ResourcefulRegistry;
+import com.faboslav.variantsandventures.common.registry.RegistryEntry;
+import com.faboslav.variantsandventures.common.registry.RegistryProvider;
+import com.faboslav.variantsandventures.common.registry.RegistryProviders;
 import net.minecraft.core.registries.BuiltInRegistries;
 import net.minecraft.sounds.SoundEvent;
 import net.minecraft.sounds.SoundEvents;
@@ -15,13 +15,15 @@ import java.util.function.Supplier;
  */
 public final class VariantsAndVenturesSoundEvents
 {
-	public static final ResourcefulRegistry<SoundEvent> SOUND_EVENTS = ResourcefulRegistries.create(BuiltInRegistries.SOUND_EVENT, VariantsAndVentures.MOD_ID);
+	public static final RegistryProvider<SoundEvent> SOUND_EVENTS = RegistryProviders.create(BuiltInRegistries.SOUND_EVENT, VariantsAndVentures.MOD_ID);
 
-	public static final Supplier<SoundEvent> ENTITY_GELID_AMBIENT = registerSoundEvent("entity.gelid.ambient");
+	//? if < 26.4 {
+	/*public static final Supplier<SoundEvent> ENTITY_GELID_AMBIENT = registerSoundEvent("entity.gelid.ambient");
 	public static final Supplier<SoundEvent> ENTITY_GELID_ATTACK = registerSoundEvent("entity.gelid.attack");
 	public static final Supplier<SoundEvent> ENTITY_GELID_DEATH = registerSoundEvent("entity.gelid.death");
 	public static final Supplier<SoundEvent> ENTITY_GELID_HURT = registerSoundEvent("entity.gelid.hurt");
 	public static final Supplier<SoundEvent> ENTITY_GELID_STEP = registerSoundEvent("entity.gelid.step");
+	*///?}
 	public static final Supplier<SoundEvent> ENTITY_MURK_AMBIENT = registerSoundEvent("entity.murk.ambient");
 	public static final Supplier<SoundEvent> ENTITY_MURK_AMBIENT_WATER = registerSoundEvent("entity.murk.ambient_water");
 	public static final Supplier<SoundEvent> ENTITY_MURK_ATTACK = registerSoundEvent("entity.murk.attack");
@@ -31,7 +33,9 @@ public final class VariantsAndVenturesSoundEvents
 	public static final Supplier<SoundEvent> ENTITY_MURK_HURT = registerSoundEvent("entity.murk.hurt");
 	public static final Supplier<SoundEvent> ENTITY_MURK_HURT_WATER = registerSoundEvent("entity.murk.hurt_water");
 	public static final Supplier<SoundEvent> ENTITY_MURK_STEP = registerSoundEvent("entity.murk.step");
-	public static final Supplier<SoundEvent> ENTITY_SNOWBALL_IMPACT = registerSoundEvent("entity.snowball.impact");
+	//? if < 26.4 {
+	/*public static final Supplier<SoundEvent> ENTITY_SNOWBALL_IMPACT = registerSoundEvent("entity.snowball.impact");
+	*///?}
 	public static final Supplier<SoundEvent> ENTITY_THICKET_AMBIENT = registerSoundEvent("entity.thicket.ambient");
 	public static final Supplier<SoundEvent> ENTITY_THICKET_ATTACK = registerSoundEvent("entity.thicket.attack");
 	public static final Supplier<SoundEvent> ENTITY_THICKET_DEATH = registerSoundEvent("entity.thicket.death");

@@ -1,7 +1,9 @@
 {
 	"replace": false,
 	"values": [
-		"variantsandventures:gelid",
+		//? if < 26.4 {
+		/*"variantsandventures:gelid",
+		*///?}
 		"variantsandventures:murk",
 		"variantsandventures:thicket",
 		"variantsandventures:verdant"

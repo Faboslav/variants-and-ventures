@@ -70,9 +70,13 @@ public final class VariantsAndVentures
 	private static void initEvents() {
 		SetupEvent.EVENT.addListener(VariantsAndVentures::setup);
 		//? if <= 1.21.11 {
-		//SetupEvent.EVENT.addListener(VariantsAndVenturesItems::registerSpawnEggs);
-		 //?}
-		EntitySpawnEvent.EVENT.addListener(GelidOnEntitySpawn::handleEntitySpawn);
+		/*SetupEvent.EVENT.addListener(VariantsAndVenturesItems::registerSpawnEggs);
+		 *///?}
+		//? if >= 26.4 {
+		EntitySpawnEvent.EVENT.addListener(FrostbiteOnEntitySpawn::handleEntitySpawn);
+		//?} else {
+		/*EntitySpawnEvent.EVENT.addListener(GelidOnEntitySpawn::handleEntitySpawn);
+		*///?}
 		EntitySpawnEvent.EVENT.addListener(HuskOnEntitySpawn::handleEntitySpawn);
 		EntitySpawnEvent.EVENT.addListener(StrayOnEntitySpawn::handleEntitySpawn);
 		//? if >= 1.20.6 {
@@ -83,7 +87,9 @@ public final class VariantsAndVentures
 		//?}
 		EntitySpawnEvent.EVENT.addListener(ThicketOnEntitySpawn::handleEntitySpawn);
 		EntitySpawnEvent.EVENT.addListener(VerdantOnEntitySpawn::handleEntitySpawn);
-		ProjectileHitEvent.EVENT.addListener(GelidOnSnowballHitEvent::handleSnowballHit);
+		//? if < 26.4 {
+		/*ProjectileHitEvent.EVENT.addListener(GelidOnSnowballHitEvent::handleSnowballHit);
+		*///?}
 		RegisterEntityAttributesEvent.EVENT.addListener(VariantsAndVenturesEntityTypes::registerEntityAttributes);
 		RegisterEntitySpawnRestrictionsEvent.EVENT.addListener(VariantsAndVenturesEntityTypes::registerEntitySpawnRestrictions);
 		AddSpawnBiomeModificationsEvent.EVENT.addListener(VariantsAndVenturesEntityTypes::addSpawnBiomeModifications);

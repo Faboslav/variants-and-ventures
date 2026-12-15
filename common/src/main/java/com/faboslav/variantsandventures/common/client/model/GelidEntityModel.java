@@ -1,4 +1,5 @@
-package com.faboslav.variantsandventures.common.client.model;
+//? if < 26.4 {
+/*package com.faboslav.variantsandventures.common.client.model;
 
 import net.minecraft.client.model.HumanoidModel;
 import net.minecraft.client.model.monster.zombie.ZombieModel;
@@ -9,8 +10,8 @@ import net.minecraft.client.model.geom.builders.*;
 import net.minecraft.client.renderer.entity.ArmorModelSet;
 import net.minecraft.client.model.geom.LayerDefinitions;
 //?} else {
-//import net.minecraft.world.entity.monster.zombie.Zombie;
-//?}
+/^import net.minecraft.world.entity.monster.zombie.Zombie;
+^///?}
 
 //? if >= 1.21.3 {
 import net.minecraft.client.renderer.entity.state.ZombieRenderState;
@@ -24,8 +25,8 @@ import net.minecraft.client.model.monster.zombie.BabyZombieModel;
 //? if >= 1.21.3 {
 public class GelidEntityModel<T extends ZombieRenderState> extends ZombieModel<T>
 //? } else {
-//public class GelidEntityModel<T extends Zombie> extends ZombieModel<T>
-//?}
+/^public class GelidEntityModel<T extends Zombie> extends ZombieModel<T>
+^///?}
 {
 	public GelidEntityModel(ModelPart root) {
 		super(root);
@@ -47,7 +48,7 @@ public class GelidEntityModel<T extends ZombieRenderState> extends ZombieModel<T
 		return mesh.map((meshDefinition) -> LayerDefinition.create(meshDefinition, 64, 32));
 	}
 	//?} else {
-	/*public static LayerDefinition createInnerArmorLayer() {
+	/^public static LayerDefinition createInnerArmorLayer() {
 		MeshDefinition mesh = HumanoidModel.createMesh(new CubeDeformation(0.5F), 0.0F);
 		return LayerDefinition.create(mesh, 64, 32);
 	}
@@ -56,7 +57,7 @@ public class GelidEntityModel<T extends ZombieRenderState> extends ZombieModel<T
 		MeshDefinition mesh = HumanoidModel.createMesh(new CubeDeformation(1.0F), 0.0F);
 		return LayerDefinition.create(mesh, 64, 32);
 	}
-	*///?}
+	^///?}
 
 	//? if >= 26.1 {
 	public static LayerDefinition createBabyBodyLayer() {
@@ -73,3 +74,4 @@ public class GelidEntityModel<T extends ZombieRenderState> extends ZombieModel<T
 	}
 	//?}
 }
+*///?}

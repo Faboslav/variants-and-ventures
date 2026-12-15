@@ -29,7 +29,8 @@ public final class VariantsAndVenturesConfigScreen
 			.title(Component.translatable("yacl3.config.variantsandventures:variantsandventures"))
 			.category(ConfigCategory.createBuilder()
 				.name(Component.translatable("yacl3.config.variantsandventures:variantsandventures.category.mod_mobs"))
-				.group(group("mod_mobs", "gelid")
+				//? if < 26.4 {
+				/*.group(group("mod_mobs", "gelid")
 					.option(bool("enableGelid", VariantsAndVenturesConfig.ENABLE_GELID_DEFAULT_VALUE, () -> config.enableGelid, value -> config.enableGelid = value))
 					.option(bool("enableGelidSpawns", VariantsAndVenturesConfig.ENABLE_GELID_SPAWNS_DEFAULT_VALUE, () -> config.enableGelidSpawns, value -> config.enableGelidSpawns = value))
 					.option(slider("gelidSpawnChance", VariantsAndVenturesConfig.GELID_SPAWN_CHANCE_DEFAULT_VALUE, () -> config.gelidSpawnChance, value -> config.gelidSpawnChance = value, 0.0, 100.0))
@@ -40,6 +41,7 @@ public final class VariantsAndVenturesConfigScreen
 					.option(bool("enableGelidSpawnersInTrialChambers", VariantsAndVenturesConfig.ENABLE_GELID_SPAWNERS_IN_TRIAL_CHAMBERS_DEFAULT_VALUE, () -> config.enableGelidSpawnersInTrialChambers, value -> config.enableGelidSpawnersInTrialChambers = value))
 					//?}
 					.build())
+				*///?}
 				.group(group("mod_mobs", "murk")
 					.option(bool("enableMurk", VariantsAndVenturesConfig.ENABLE_MURK_DEFAULT_VALUE, () -> config.enableMurk, value -> config.enableMurk = value))
 					.option(bool("enableMurkSpawns", VariantsAndVenturesConfig.ENABLE_MURK_SPAWNS_DEFAULT_VALUE, () -> config.enableMurkSpawns, value -> config.enableMurkSpawns = value))
@@ -94,6 +96,15 @@ public final class VariantsAndVenturesConfigScreen
 					.option(slider("boggedMinimumYLevel", VariantsAndVenturesConfig.BOGGED_MINIMUM_Y_LEVEL_DEFAULT_VALUE, () -> config.boggedMinimumYLevel, value -> config.boggedMinimumYLevel = value, -256, 256))
 					.option(bool("enableBoggedSpawners", VariantsAndVenturesConfig.ENABLE_BOGGED_SPAWNERS_DEFAULT_VALUE, () -> config.enableBoggedSpawners, value -> config.enableBoggedSpawners = value))
 					.option(slider("boggedSpawnerChance", VariantsAndVenturesConfig.BOGGED_SPAWNER_CHANCE_DEFAULT_VALUE, () -> config.boggedSpawnerChance, value -> config.boggedSpawnerChance = value, 0.0, 100.0))
+					.build())
+				//?}
+				//? if >= 26.4 {
+				.group(group("vanilla_mobs", "frostbite")
+					.option(bool("enableBetterFrostbiteSpawns", VariantsAndVenturesConfig.ENABLE_BETTER_FROSTBITE_SPAWNS_DEFAULT_VALUE, () -> config.enableBetterFrostbiteSpawns, value -> config.enableBetterFrostbiteSpawns = value))
+					.option(slider("frostbiteSpawnChance", VariantsAndVenturesConfig.FROSTBITE_SPAWN_CHANCE_DEFAULT_VALUE, () -> config.frostbiteSpawnChance, value -> config.frostbiteSpawnChance = value, 0.0, 100.0))
+					.option(slider("frostbiteMinimumYLevel", VariantsAndVenturesConfig.FROSTBITE_MINIMUM_Y_LEVEL_DEFAULT_VALUE, () -> config.frostbiteMinimumYLevel, value -> config.frostbiteMinimumYLevel = value, -256, 256))
+					.option(bool("enableFrostbiteSpawners", VariantsAndVenturesConfig.ENABLE_FROSTBITE_SPAWNERS_DEFAULT_VALUE, () -> config.enableFrostbiteSpawners, value -> config.enableFrostbiteSpawners = value))
+					.option(slider("frostbiteSpawnerChance", VariantsAndVenturesConfig.FROSTBITE_SPAWNER_CHANCE_DEFAULT_VALUE, () -> config.frostbiteSpawnerChance, value -> config.frostbiteSpawnerChance = value, 0.0, 100.0))
 					.build())
 				//?}
 				//? if >= 1.21.11 {

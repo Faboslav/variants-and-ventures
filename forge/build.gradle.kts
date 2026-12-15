@@ -47,14 +47,6 @@ dependencies {
 		jarJar(it)
 	}
 
-	// Required dependencies
-	modImplementation(
-		"com.teamresourceful.resourcefullib:resourcefullib-forge-${commonMod.dep("resourceful_lib.mc")}:${
-			commonMod.dep(
-				"resourceful_lib.lib"
-			)
-		}"
-	)
 	commonMod.depOrNull("yacl")?.let { yaclVersion ->
 		modImplementation("dev.isxander:yet-another-config-lib:${yaclVersion}-forge")
 	}

@@ -14,7 +14,7 @@ import org.spongepowered.asm.mixin.Unique;
 public final class VillagerHostilesSensorMixin
 {
 	@Unique
-	private static final ImmutableMap<EntityType<?>, Float> VARIANTSANDVENTURES_SQUARED_DISTANCES_FOR_DANGER = ImmutableMap.<EntityType<?>, Float>builder().put(VariantsAndVenturesEntityTypes.GELID.get(), 8.0F).put(VariantsAndVenturesEntityTypes.THICKET.get(), 8.0F).build();
+	private static final ImmutableMap<EntityType<?>, Float> VARIANTSANDVENTURES_SQUARED_DISTANCES_FOR_DANGER = ImmutableMap.<EntityType<?>, Float>builder()/*? if < 26.4 {*//*.put(VariantsAndVenturesEntityTypes.GELID.get(), 8.0F)*//*?}*/.put(VariantsAndVenturesEntityTypes.THICKET.get(), 8.0F).build();
 
 	@WrapMethod(
 		method = "isClose"

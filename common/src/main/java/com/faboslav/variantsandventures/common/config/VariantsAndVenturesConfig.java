@@ -2,7 +2,8 @@ package com.faboslav.variantsandventures.common.config;
 
 public final class VariantsAndVenturesConfig
 {
-	public static final boolean ENABLE_GELID_DEFAULT_VALUE = true;
+	//? if < 26.4 {
+	/*public static final boolean ENABLE_GELID_DEFAULT_VALUE = true;
 	public static final boolean ENABLE_GELID_SPAWNS_DEFAULT_VALUE = true;
 	public static final double GELID_SPAWN_CHANCE_DEFAULT_VALUE = 80;
 	public static final int GELID_MINIMUM_Y_LEVEL_DEFAULT_VALUE = -64;
@@ -11,6 +12,7 @@ public final class VariantsAndVenturesConfig
 	//? if >= 1.21 {
 	public static final boolean ENABLE_GELID_SPAWNERS_IN_TRIAL_CHAMBERS_DEFAULT_VALUE = true;
 	//?}
+	*///?}
 
 	public static final boolean ENABLE_MURK_DEFAULT_VALUE = true;
 	public static final boolean ENABLE_MURK_SPAWNS_DEFAULT_VALUE = true;
@@ -59,6 +61,14 @@ public final class VariantsAndVenturesConfig
 	public static final double BOGGED_SPAWNER_CHANCE_DEFAULT_VALUE = 80;
 	//?}
 
+	//? if >= 26.4 {
+	public static final boolean ENABLE_BETTER_FROSTBITE_SPAWNS_DEFAULT_VALUE = true;
+	public static final double FROSTBITE_SPAWN_CHANCE_DEFAULT_VALUE = 80;
+	public static final int FROSTBITE_MINIMUM_Y_LEVEL_DEFAULT_VALUE = -64;
+	public static final boolean ENABLE_FROSTBITE_SPAWNERS_DEFAULT_VALUE = true;
+	public static final double FROSTBITE_SPAWNER_CHANCE_DEFAULT_VALUE = 80;
+	//?}
+
 	//? if >= 1.21.11 {
 	public static final boolean ENABLE_BETTER_PARCHED_SPAWNS_DEFAULT_VALUE = true;
 	public static final double PARCHED_SPAWN_CHANCE_DEFAULT_VALUE = 80;
@@ -67,7 +77,8 @@ public final class VariantsAndVenturesConfig
 	public static final double PARCHED_SPAWNER_CHANCE_DEFAULT_VALUE = 80;
 	//?}
 
-	public boolean enableGelid = ENABLE_GELID_DEFAULT_VALUE;
+	//? if < 26.4 {
+	/*public boolean enableGelid = ENABLE_GELID_DEFAULT_VALUE;
 	public boolean enableGelidSpawns = ENABLE_GELID_SPAWNS_DEFAULT_VALUE;
 	public double gelidSpawnChance = GELID_SPAWN_CHANCE_DEFAULT_VALUE;
 	public int gelidMinimumYLevel = GELID_MINIMUM_Y_LEVEL_DEFAULT_VALUE;
@@ -76,6 +87,7 @@ public final class VariantsAndVenturesConfig
 	//? if >= 1.21 {
 	public boolean enableGelidSpawnersInTrialChambers = ENABLE_GELID_SPAWNERS_IN_TRIAL_CHAMBERS_DEFAULT_VALUE;
 	//?}
+	*///?}
 
 	public boolean enableMurk = ENABLE_MURK_DEFAULT_VALUE;
 	public boolean enableMurkSpawns = ENABLE_MURK_SPAWNS_DEFAULT_VALUE;
@@ -122,6 +134,14 @@ public final class VariantsAndVenturesConfig
 	public int boggedMinimumYLevel = BOGGED_MINIMUM_Y_LEVEL_DEFAULT_VALUE;
 	public boolean enableBoggedSpawners = ENABLE_BOGGED_SPAWNERS_DEFAULT_VALUE;
 	public double boggedSpawnerChance = BOGGED_SPAWNER_CHANCE_DEFAULT_VALUE;
+	//?}
+
+	//? if >= 26.4 {
+	public boolean enableBetterFrostbiteSpawns = ENABLE_BETTER_FROSTBITE_SPAWNS_DEFAULT_VALUE;
+	public double frostbiteSpawnChance = FROSTBITE_SPAWN_CHANCE_DEFAULT_VALUE;
+	public int frostbiteMinimumYLevel = FROSTBITE_MINIMUM_Y_LEVEL_DEFAULT_VALUE;
+	public boolean enableFrostbiteSpawners = ENABLE_FROSTBITE_SPAWNERS_DEFAULT_VALUE;
+	public double frostbiteSpawnerChance = FROSTBITE_SPAWNER_CHANCE_DEFAULT_VALUE;
 	//?}
 
 	//? if >= 1.21.11 {

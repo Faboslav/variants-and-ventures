@@ -1,4 +1,5 @@
-package com.faboslav.variantsandventures.common.entity.mob;
+//? if < 26.4 {
+/*package com.faboslav.variantsandventures.common.entity.mob;
 
 import com.faboslav.variantsandventures.common.VariantsAndVentures;
 import com.faboslav.variantsandventures.common.entity.ai.GelidSnowballRangedAttackGoal;
@@ -98,8 +99,8 @@ public final class GelidEntity extends Zombie
 		//? if >=1.21.3 {
 		Snowball snowball = new Snowball(this.level(), this, itemStack);
 		//?} else {
-		//Snowball snowball = new Snowball(this.level(), this);
-		//?}
+		/^Snowball snowball = new Snowball(this.level(), this);
+		^///?}
 		double d = target.getEyeY() - 1.100000023841858;
 		double e = target.getX() - this.getX();
 		double f = d - snowball.getY();
@@ -110,8 +111,8 @@ public final class GelidEntity extends Zombie
 		//? if >=26.3 {
 		this.swing(InteractionHand.OFF_HAND, SwingAnimation.DEFAULT);
 		//?} else {
-		//this.swing(InteractionHand.OFF_HAND);
-		//?}
+		/^this.swing(InteractionHand.OFF_HAND);
+		^///?}
 		this.level().addFreshEntity(snowball);
 	}
 
@@ -119,20 +120,20 @@ public final class GelidEntity extends Zombie
 	//? if >=1.21.3 {
 	public boolean doHurtTarget(ServerLevel level, Entity source)
 	//?} else {
-	//public boolean doHurtTarget(Entity source)
-	 //?}
+	/^public boolean doHurtTarget(Entity source)
+	 ^///?}
 	{
 		//? if < 1.21.3 {
-		//var level = this.level();
-		//?}
+		/^var level = this.level();
+		^///?}
 
 		level.broadcastEntityEvent(this, EntityEvent.START_ATTACKING);
 		this.playSound(VariantsAndVenturesSoundEvents.ENTITY_GELID_ATTACK.get(), 1.0f, this.getVoicePitch());
 		//? if >=1.21.3 {
 		boolean attackResult = super.doHurtTarget(level, source);
 		//?} else {
-		//boolean attackResult = super.doHurtTarget(source);
-		//?}
+		/^boolean attackResult = super.doHurtTarget(source);
+		^///?}
 
 		if (
 			attackResult && this.getMainHandItem().isEmpty()
@@ -151,4 +152,4 @@ public final class GelidEntity extends Zombie
 		AdvancementHelper.triggerMonsterHunter(this.level(), damageSource);
 	}
 }
-
+*///?}

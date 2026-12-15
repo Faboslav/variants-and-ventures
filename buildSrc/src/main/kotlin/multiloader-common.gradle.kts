@@ -96,13 +96,6 @@ repositories {
 			includeGroup("me.djtheredstoner")
 		}
 	}
-	maven("https://maven.resourcefulbees.com/repository/maven-public/") {
-		name = "ResourcefulBees"
-		content {
-			includeGroupAndSubgroups("com.teamresourceful")
-			includeGroupAndSubgroups("earth.terrarium")
-		}
-	}
 	maven("https://oss.sonatype.org/content/repositories/snapshots") {
 		content {
 			includeGroupByRegex(".*")
@@ -130,8 +123,6 @@ tasks {
 			"fabricApiVersion" to commonMod.depOrNull("fabric-api"),
 			"neoForgeVersion" to commonMod.depOrNull("neoforge"),
 			"yaclVersion" to commonMod.depOrNull("yacl"),
-			"resourcefulLibMcVersion" to commonMod.depOrNull("resourceful_lib.mc"),
-			"resourcefulLibLibVersion" to commonMod.depOrNull("resourceful_lib.lib"),
 		).filterValues { it?.isNotEmpty() == true }.mapValues { (_, v) -> v!! }
 
 		val jsonExpandProps = expandProps.mapValues { (_, v) -> v.replace("\n", "\\\\n") }
@@ -140,7 +131,7 @@ tasks {
 				expand(expandProps)
 			}
 
-		filesMatching(listOf("pack.mcmeta", "fabric.mod.json", "*.mixins.json")) {
+		filesMatching(listOf("pack.mcmeta", "fabric.mod.json", "*.mixins.json", "*.mixins.json5")) {
 			expand(jsonExpandProps)
 		}
 
